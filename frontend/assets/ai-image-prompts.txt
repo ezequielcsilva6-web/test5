@@ -1,0 +1,19 @@
+Prompt principal (Hero - estilo moderno, fotorealista)
+"A modern upscale barbershop interior, warm natural light, minimalist wood and matte black accents, barber chair in foreground with clean lines, barber tools neatly arranged, cinematic shallow depth of field, photorealistic, 50mm lens, 4k, high detail, warm color grading, editorial composition"
+
+Prompt 2 (Retrato profissional)
+"Portrait of a barber (male, 30s) with stylish haircut and trimmed beard, soft cinematic lighting, neutral studio background, medium shot, photorealistic, high detail, natural skin tones, slight smile, wearing barber apron" 
+
+Prompt 3 (Serviço - corte)
+"Close-up of haircut in progress: barber cutting hair with scissors, dynamic motion, hair clippings in mid-air, warm tones, high detail, 85mm, action freeze, editorial style"
+
+Prompt 4 (Barber pole / ícone)
+"Stylized barber pole with modern twist: sleek metallic finish, teal and copper stripes, soft reflections, minimalist background, 3D photorealistic render, high detail"
+
+Instruções de uso
+- Copie cada prompt e cole no gerador de imagens de sua preferência (DALL·E, Midjourney, Stable Diffusion, etc.).
+- Para Midjourney, adicione parâmetros (ex: "--v 6 --q 2 --ar 16:9").
+- Para Stable Diffusion / Automatic1111, use steps 30-60, sampler Euler a, cfg 7-9, size 1024x1024 ou 1536x960.
+- Quando tiver as imagens, salve em `front/public/images/` (ex.: `hero-ai.jpg`, `barber-portrait.jpg`, `corte.jpg`, `barber-pole.jpg`).
+
+Quer que eu gere as imagens automaticamente usando sua chave (DALL·E / Stable Diffusion)? Se sim, me passe a chave e diga qual serviço prefere (ou eu executo instruções passo-a-passo para você).
